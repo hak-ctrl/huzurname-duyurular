@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "announcements": []
+  "announcements": [
+    {
+      "from": "2026-12-02",
+      "to": "2026-12-02",
+      "tr": "YENİ GÜNCELLEME YAYINDA",
+      "en": "YENİ GÜNCELLEME YAYINDA"
+    }
+  ]
 }
