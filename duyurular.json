@@ -1,4 +1,21 @@
 {
   "version": 1,
-  "announcements": []
+  "announcements": [],
+  "ticker": {
+    "order": [
+      "duyurular",
+      "regaip",
+      "ramazan",
+      "cuma-selami",
+      "dini-gun",
+      "dervis",
+      "cuma-kartlari"
+    ],
+    "hidden": [
+      "cuma-selami",
+      "dini-gun",
+      "dervis",
+      "cuma-kartlari"
+    ]
+  }
 }
