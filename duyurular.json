@@ -19,7 +19,20 @@
     ]
   },
   "control": {
-    "notices": [],
+    "notices": [
+      {
+        "id": "28faff23-061d-43bb-8106-f16d9871aa80",
+        "tr": "HUZURNÂME YENİLENİYOR. YENİ İÇ TASARIMI VE ÖZELLİKLERİ İLE YAKINDA SİZLERLE.",
+        "en": "HUZURNÂME YENİLENİYOR. YENİ İÇ TASARIMI VE ÖZELLİKLERİ İLE YAKINDA SİZLERLE.",
+        "detailsTr": "",
+        "detailsEn": "",
+        "startsAt": 1796337960000,
+        "endsAt": 1796424360000,
+        "priority": 1,
+        "placement": "ticker",
+        "target": ""
+      }
+    ],
     "featured": null,
     "holds": []
   }
