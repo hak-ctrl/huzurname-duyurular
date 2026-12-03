@@ -26,7 +26,20 @@
     ]
   },
   "control": {
-    "notices": [],
+    "notices": [
+      {
+        "id": "3ef86ab3-7a7a-4d30-b82c-f3a0444727a7",
+        "tr": "DENEME",
+        "en": "DENEME",
+        "detailsTr": "Deneme bir iki...",
+        "detailsEn": "Deneme bir iki...",
+        "startsAt": 1796262120000,
+        "endsAt": 1796265720000,
+        "priority": 0,
+        "placement": "both",
+        "target": ""
+      }
+    ],
     "featured": null,
     "holds": []
   }
