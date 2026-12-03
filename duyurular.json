@@ -24,5 +24,23 @@
       "dervis",
       "cuma-kartlari"
     ]
+  },
+  "control": {
+    "notices": [
+      {
+        "id": "08467a56-0341-40ee-a5e4-bf6e26974800",
+        "tr": "HUZURNAME ALBÜMÜ YAYINDA",
+        "en": "HUZURNAME ALBÜMÜ YAYINDA",
+        "detailsTr": "",
+        "detailsEn": "",
+        "startsAt": 1796258400000,
+        "endsAt": 1796258580000,
+        "priority": 1,
+        "placement": "both",
+        "target": "recitals"
+      }
+    ],
+    "featured": null,
+    "holds": []
   }
 }
