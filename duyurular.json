@@ -38,6 +38,18 @@
         "priority": 0,
         "placement": "both",
         "target": ""
+      },
+      {
+        "id": "a86d2f6d-b0fa-433f-a627-287f3c627333",
+        "tr": "TEŞEKKÜR LİSTESİ",
+        "en": "TEŞEKKÜR LİSTESİ",
+        "detailsTr": "Ramazan Bal\nAhmet Bal",
+        "detailsEn": "Ramazan Bal\nAhmet Bal",
+        "startsAt": 1796265660000,
+        "endsAt": 1796269260000,
+        "priority": 0,
+        "placement": "both",
+        "target": ""
       }
     ],
     "featured": null,
