@@ -1,13 +1,6 @@
 {
   "version": 1,
-  "announcements": [
-    {
-      "from": "2026-12-02",
-      "to": "2026-12-02",
-      "tr": "GÜNCELLEME YAYINDA.",
-      "en": "GÜNCELLEME YAYINDA."
-    }
-  ],
+  "announcements": [],
   "ticker": {
     "order": [
       "duyurular",
