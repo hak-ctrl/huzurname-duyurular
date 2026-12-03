@@ -19,20 +19,7 @@
     ]
   },
   "control": {
-    "notices": [
-      {
-        "id": "a86d2f6d-b0fa-433f-a627-287f3c627333",
-        "tr": "TEŞEKKÜR LİSTESİ",
-        "en": "TEŞEKKÜR LİSTESİ",
-        "detailsTr": "1 - Ramazan Bal\n2 - Ahmet Bal\n3 - Sümeyye Bal\n4 - Nazmiye Kahramantürk\n5 - Osman Koç\n6 - Zeynep Bitti",
-        "detailsEn": "1 - Ramazan Bal\n2 - Ahmet Bal\n3 - Sümeyye Bal\n4 - Nazmiye Kahramantürk\n5 - Osman Koç\n6 - Zeynep Bitti",
-        "startsAt": 1796265660000,
-        "endsAt": 1796269260000,
-        "priority": 0,
-        "placement": "both",
-        "target": ""
-      }
-    ],
+    "notices": [],
     "featured": null,
     "holds": []
   }
