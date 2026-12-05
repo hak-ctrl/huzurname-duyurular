@@ -31,6 +31,18 @@
         "priority": 1,
         "placement": "ticker",
         "target": ""
+      },
+      {
+        "id": "69bc9170-c3d3-43d1-8511-f1bb7a0abc3e",
+        "tr": "TEST",
+        "en": "TEST",
+        "detailsTr": "Bu bir test duyurusudur.",
+        "detailsEn": "Bu bir test duyurusudur.",
+        "startsAt": 1796507160000,
+        "endsAt": 1796510760000,
+        "priority": 0,
+        "placement": "both",
+        "target": ""
       }
     ],
     "featured": null,
