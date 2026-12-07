@@ -19,7 +19,20 @@
     ]
   },
   "control": {
-    "notices": [],
+    "notices": [
+      {
+        "id": "61d4a9d8-bbcc-450d-8312-a4d4067f5f9f",
+        "tr": "VAKTİN HAYIR, GÖNLÜN FERAH OLSUN. BUGÜN DE KALBİNE BİR DAMLA SEKÎNET BIRAKMAK İÇİN BURADASIN; SAFALAR GETİRDİN.",
+        "en": "VAKTİN HAYIR, GÖNLÜN FERAH OLSUN. BUGÜN DE KALBİNE BİR DAMLA SEKÎNET BIRAKMAK İÇİN BURADASIN; SAFALAR GETİRDİN.",
+        "detailsTr": "",
+        "detailsEn": "",
+        "startsAt": 1796603220000,
+        "endsAt": 1796689620000,
+        "priority": 2,
+        "placement": "ticker",
+        "target": ""
+      }
+    ],
     "featured": null,
     "holds": []
   }
