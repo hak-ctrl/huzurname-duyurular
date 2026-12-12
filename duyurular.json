@@ -12,7 +12,11 @@
       "cuma-kartlari"
     ],
     "hidden": [
-      "cuma-kartlari"
+      "regaip",
+      "ramazan",
+      "cuma-selami",
+      "dini-gun",
+      "dervis"
     ]
   },
   "control": {
