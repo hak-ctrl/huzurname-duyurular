@@ -19,15 +19,15 @@
     "notices": [
       {
         "id": "84c5485b-b6a4-4a31-8a19-b55867c191d8",
-        "tr": "GÜNCELLEME",
-        "en": "GÜNCELLEME",
+        "tr": "GÜNCELLEME YAYINLANDI. YENİLİKLERDEN YARARLANMAK İÇİN UYGULAMAYI GÜNCELLEYEBİLİRSİNİZ.",
+        "en": "GÜNCELLEME YAYINLANDI. YENİLİKLERDEN YARARLANMAK İÇİN UYGULAMAYI GÜNCELLEYEBİLİRSİNİZ.",
         "detailsTr": "• Dinletiler artık YouTube'a girmeden uygulama içerisinde.\n• Üç Aylar ile Evrâd ve Tesbihat bölümleri eklendi.\n• Videolu Mesajlar eklendi.\n• Mahya widget'ı ve çok sayıda yeni widget eklendi.\n• Sesli yardımda erkek veya kadın sesi seçilebiliyor.\n• Kur'an-ı Kerim bölümü sıfırdan tasarlandı artık çok daha kullanışlı.\n• Görsel ve hız iyileştirmeleri yapıldı.",
         "detailsEn": "• Dinletiler artık YouTube'a girmeden uygulama içerisinde.\n• Üç Aylar ile Evrâd ve Tesbihat bölümleri eklendi.\n• Videolu Mesajlar eklendi.\n• Mahya widget'ı ve çok sayıda yeni widget eklendi.\n• Sesli yardımda erkek veya kadın sesi seçilebiliyor.\n• Kur'an-ı Kerim bölümü sıfırdan tasarlandı artık çok daha kullanışlı.\n• Görsel ve hız iyileştirmeleri yapıldı.",
-        "startsAt": 1797035340000,
-        "endsAt": 1797640140000,
+        "startsAt": 1797036360000,
+        "endsAt": 1797641160000,
         "priority": 1,
         "placement": "both",
-        "target": ""
+        "target": "app-update"
       }
     ],
     "featured": null,
