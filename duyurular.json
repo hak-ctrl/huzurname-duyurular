@@ -28,6 +28,18 @@
         "priority": 1,
         "placement": "both",
         "target": "app-update"
+      },
+      {
+        "id": "94f818dc-ece3-40d3-beb0-3ff87c26f77a",
+        "tr": "DİKKAT! YATSI VAKTİ EKSİK DEĞİLDİR. ANA EKRANDA AYNI ANDA 5 VAKİT GÖSTERİLİR. İMSAK VAKTİ GEÇİNCE İMSAK EKRANDAN ÇIKAR, YATSI EKRANA GELİR. HERKESİN ANLAYACAĞI ŞEKİLDE DÜZELTİLECEK",
+        "en": "DİKKAT! YATSI VAKTİ EKSİK DEĞİLDİR. ANA EKRANDA AYNI ANDA 5 VAKİT GÖSTERİLİR. İMSAK VAKTİ GEÇİNCE İMSAK EKRANDAN ÇIKAR, YATSI EKRANA GELİR. HERKESİN ANLAYACAĞI ŞEKİLDE DÜZELTİLECEK",
+        "detailsTr": "",
+        "detailsEn": "",
+        "startsAt": 1797105300000,
+        "endsAt": 1797191700000,
+        "priority": 0,
+        "placement": "ticker",
+        "target": ""
       }
     ],
     "featured": null,
