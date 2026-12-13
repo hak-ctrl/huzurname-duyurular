@@ -20,20 +20,7 @@
     ]
   },
   "control": {
-    "notices": [
-      {
-        "id": "9aa6bb9d-0215-408b-8c11-4639040f552a",
-        "tr": "3 FARKLI KIBLE TASARIMI BULUNMAKTADIR. YOL VE UFUK TASARIMINI KULLANMAKTA ZORLANANLAR HERKESE HİTAP EDEN 'KONAK' TASARIMINI KULLANABİLİRLER.",
-        "en": "3 FARKLI KIBLE TASARIMI BULUNMAKTADIR. YOL VE UFUK TASARIMINI KULLANMAKTA ZORLANANLAR HERKESE HİTAP EDEN 'KONAK' TASARIMINI KULLANABİLİRLER.",
-        "detailsTr": "",
-        "detailsEn": "",
-        "startsAt": 1797105360000,
-        "endsAt": 1797191760000,
-        "priority": 0,
-        "placement": "ticker",
-        "target": ""
-      }
-    ],
+    "notices": [],
     "featured": null,
     "holds": []
   }
