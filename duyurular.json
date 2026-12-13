@@ -24,12 +24,12 @@
     "notices": [
       {
         "id": "032252ca-4161-4f53-8f63-a6bc9bd5e405",
-        "tr": "ANDROID'DE YENİ GÜNCELLEME YAYINDA. IPHONE GÜNCELLEMESİ ÇOK YAKINDA. GÜNCELLEMEK İÇİN TIKLAYINIZ.",
-        "en": "ANDROID'DE YENİ GÜNCELLEME YAYINDA. IPHONE GÜNCELLEMESİ ÇOK YAKINDA. GÜNCELLEMEK İÇİN TIKLAYINIZ.",
-        "detailsTr": "Android'de yeni güncelleme yayında. iPhone güncellemesi çok yakında. Güncellemek için tıklayınız.",
-        "detailsEn": "Android'de yeni güncelleme yayında. iPhone güncellemesi çok yakında. Güncellemek için tıklayınız.",
-        "startsAt": 1797139860000,
-        "endsAt": 1797744660000,
+        "tr": "GÜNCELLEME YAYINDA. GÜNCELLEMEK İÇİN TIKLAYINIZ.",
+        "en": "GÜNCELLEME YAYINDA. GÜNCELLEMEK İÇİN TIKLAYINIZ.",
+        "detailsTr": "Güncelleme yayında. Güncellemek için tıklayınız.",
+        "detailsEn": "Güncelleme yayında. Güncellemek için tıklayınız.",
+        "startsAt": 1797197520000,
+        "endsAt": 1797802320000,
         "priority": 2,
         "placement": "both",
         "target": "app-update"
