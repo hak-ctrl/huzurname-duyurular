@@ -30,9 +30,9 @@
         "detailsEn": "Android'de yeni güncelleme yayında. iPhone güncellemesi çok yakında. Güncellemek için tıklayınız.",
         "startsAt": 1797139860000,
         "endsAt": 1797744660000,
-        "priority": 0,
+        "priority": 2,
         "placement": "both",
-        "target": ""
+        "target": "app-update"
       }
     ],
     "featured": null,
