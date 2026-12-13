@@ -20,7 +20,20 @@
     ]
   },
   "control": {
-    "notices": [],
+    "notices": [
+      {
+        "id": "032252ca-4161-4f53-8f63-a6bc9bd5e405",
+        "tr": "GÜNCELLEME YAYINLANDI",
+        "en": "GÜNCELLEME YAYINLANDI",
+        "detailsTr": "Android'de yeni güncelleme yayında. iPhone güncellemesi çok yakında. Güncellemek için tıklayınız.",
+        "detailsEn": "Android'de yeni güncelleme yayında. iPhone güncellemesi çok yakında. Güncellemek için tıklayınız.",
+        "startsAt": 1797139860000,
+        "endsAt": 1797744660000,
+        "priority": 0,
+        "placement": "both",
+        "target": ""
+      }
+    ],
     "featured": null,
     "holds": []
   }
